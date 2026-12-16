@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사과 게임 · APPLE 10 · BRAIN LEVEL</title>
+<link rel="stylesheet" href="play.css"><script type="module" src="apple.mjs"></script></head>
+<body class="apple">
+<header><a href="../index.html#games">← 통합 홈</a><b>BRAIN LEVEL</b><button id="reset">설정으로</button></header>
+<main>
+<section id="setup">
+<img src="/apple.svg" alt=""><h1>사과 게임 · APPLE 10</h1>
+<p>숫자 타일의 합이 10이면 한 개당 1점! 빈칸은 0입니다.</p>
+<label>선택 방식<select id="mode"><option value="A">MODE A · 직사각형</option><option value="B">MODE B · 인접 경로</option></select></label>
+<p id="guide">처음과 끝을 누르거나 직사각형으로 드래그하세요.</p>
+<label>난이도<select id="level"></select></label>
+<div id="custom" hidden></div>
+<label class="check"><input type="checkbox" id="daily"> 오늘의 도전 · 같은 날짜의 같은 문제판</label>
+<p id="best"></p>
+<button class="primary" id="start">게임 시작</button>
+<small>이 브라우저에 개인 연습 결과만 저장합니다.</small>
+</section>
+<section id="play" hidden>
+<div class="status"><b id="target"></b><time id="clock"></time></div>
+<p id="feedback" aria-live="polite"></p>
+<div id="board"></div><div id="tools"></div>
+</section>
+<section id="result" hidden>
+<small>사과 게임 · APPLE 10</small><h1 id="reason"></h1>
+<h2 id="score"></h2><p id="details"></p><p id="saved"></p>
+<button class="primary" id="again">다시 도전</button>
+<button id="change">설정 변경</button> <a href="../index.html#games">통합 홈</a>
+</section>
+</main></body></html>
+

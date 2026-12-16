@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GROW PLATFORM</title>
+<link rel="stylesheet" href="./portal.css">
+<script defer src="./portal.js"></script>
+</head>
+<body id="home">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3Z"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M7 6h10q3 0 4 6l1 5q-1 5-6-1H8q-5 6-6 1l1-5q1-6 4-6ZM6 11h4M8 9v4m7-1h.1m2-2h.1"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20v-8h4v8zm6 0V4h4v16zm6 0V9h4v11z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v10q0 2-2 2H9l-6 4V6q0-2 1-2ZM8 9h9m-9 4h6"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v3"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#6948ed"/><path d="M9 26 17 18 22 23 31 13M23 13H31V21" stroke="white" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>GROW <span>PLATFORM</span></a>
+<nav aria-label="주 메뉴"><a href="#home">홈</a><a href="#games">게임</a><a href="#ranking">랭킹</a><a href="#board">게시판</a><a href="#records">내 기록</a></nav>
+<div class="account"><button data-plan="회원 기능">로그인</button><button class="primary" data-plan="회원 기능">회원가입</button><small>준비 중</small></div>
+</div></header>
+<main class="wrap">
+<section class="hall" id="ranking">
+<img src="./cup.svg" alt="">
+<div class="champ"><div class="row"><h1>명예의 전당</h1><a class="all" href="#records">전체 랭킹 보기 <svg><use href="#arrow"/></svg></a></div>
+<p>아직 등록된 기록이 없습니다. <strong>첫 번째 1위에 도전하세요!</strong></p>
+<!-- 실제 순위가 없는 동안에는 종목만 표시한다. -->
+<ul><li><span>🏆 수학 게임</span></li>
+<li><span>🏆 기억력 카드 게임</span></li>
+<li><span>🏆 사과 MODE A</span></li>
+<li><span>🏆 사과 MODE B</span></li>
+<li><span>🏆 숫자 찾기</span></li></ul>
+</div></section>
+<section id="games">
+<div class="heading"><h2>BRAIN LEVEL</h2><span>무료 게임 4종</span></div>
+<div class="grid">
+<article class="math">
+<img src="./math.svg" alt="">
+<div class="tag">무료</div>
+<h3>수학 게임</h3>
+<p>사칙연산을 빠르고 정확하게 풀어보세요.</p>
+<a class="play-link" href="./math/index.html">게임 시작 →</a>
+</article>
+
+<article class="memory">
+<img src="./memory.svg" alt="">
+<div class="tag">무료</div>
+<h3>기억력 카드 게임</h3>
+<p>뒤집힌 카드 속 같은 그림을 찾아보세요.</p>
+<a class="play-link" href="./play/memory.html">게임 시작 →</a>
+</article>
+
+<article class="apple">
+<img src="./apple.svg" alt="">
+<div class="tag">무료</div>
+<h3>사과 게임 <span>APPLE 10</span></h3>
+<p>숫자를 선택해 합계 10을 만들어보세요.</p>
+<a class="play-link" href="./play/apple.html">게임 시작 →</a>
+</article>
+
+<article class="rush">
+<img src="./rush.svg" alt="">
+<div class="tag">무료</div>
+<h3>숫자 찾기 <span>NUMBER RUSH</span></h3>
+<p>1부터 순서대로 숫자를 빠르게 찾아보세요.</p>
+<a class="play-link" href="./play/rush.html">게임 시작 →</a>
+</article>
+</div></section>
+<!-- 콘텐츠는 게임 종목과 분리하고 서비스가 열리기 전에는 이동 링크를 두지 않는다. -->
+<section id="contents" aria-labelledby="contents-title">
+<div class="heading"><h2 id="contents-title">콘텐츠</h2></div>
+<div class="grid">
+<div class="service dopamine">
+<svg viewBox="0 0 140 120" aria-hidden="true">
+<defs><linearGradient id="orb" x2=".6" y2="1"><stop stop-color="#ffa5ce"/><stop offset=".48" stop-color="#965df8"/><stop offset="1" stop-color="#4c31cc"/></linearGradient></defs>
+<circle cx="70" cy="60" r="43" fill="url(#orb)"/>
+<path d="M31 42C-40 111 147 75 124 35Q121 30 109 30" fill="none" stroke="#c7a9ff" stroke-width="5" stroke-linecap="round" transform="rotate(-9 70 60)"/>
+<path d="M58 39Q58 34 63 37L94 54Q100 57 94 61L63 80Q58 83 58 77Z" fill="white"/>
+<path d="M22 12Q24 24 34 25Q23 26 22 38Q20 26 10 25Q21 24 22 12" fill="#ffba3e"/>
+<circle cx="118" cy="91" r="6" fill="#ffadd3"/>
+</svg>
+<div><strong>준비 중</strong><h3>GROW DOPAMINE</h3><p>심심할 때, 그냥 한 번 눌러봐.</p></div>
+</div>
+<div class="service planned"><span aria-hidden="true">✦</span>개발 예정</div><div class="service planned"><span aria-hidden="true">✦</span>개발 예정</div><div class="service planned"><span aria-hidden="true">✦</span>개발 예정</div>
+</div>
+</section>
+<section class="panel" id="records"><div class="row"><h2>내 기록 및 랭킹</h2><small>준비 중</small></div>
+<div class="items"><button data-plan="내 기록">내 기록</button>
+<button data-plan="친구 랭킹">친구 랭킹</button>
+<button data-plan="전체 랭킹">전체 랭킹</button></div>
+<p>게임 완료 후 서버에서 확인한 기록만 공식 순위에 등록됩니다.</p></section>
+<section class="panel" id="board"><div class="row"><h2>자유게시판</h2><small>준비 중</small></div>
+<div class="row board"><b>최근 게시글</b><div><button data-plan="글쓰기">글쓰기</button><button data-plan="게시판">전체 게시판 보기</button></div></div>
+<p class="empty">아직 등록된 게시글이 없습니다.</p></section>
+<section class="panel studio"><svg><use href="#lock"/></svg><div><h2>GROW STUDIO <em>PREMIUM</em></h2><p>AI 쇼츠 자동 제작 프로그램</p></div><b>유료 서비스 출시 준비 중</b></section>
+<footer>GROW PLATFORM · 서비스명과 게임명은 임시 명칭입니다. <a href="#home">맨 위로 ↑</a></footer>
+</main>
+<nav class="mobile" aria-label="모바일 메뉴"><a href="#home"><svg><use href="#house"/></svg>홈</a><a href="#games"><svg><use href="#pad"/></svg>게임</a><a href="#ranking"><svg><use href="#bars"/></svg>랭킹</a><a href="#board"><svg><use href="#chat"/></svg>게시판</a><a href="#records"><svg><use href="#user"/></svg>내 정보</a></nav>
+<dialog aria-labelledby="notice"><form method="dialog"><h2 id="notice">준비 중</h2><p></p><button class="primary">확인</button></form></dialog>
+</body></html>
+

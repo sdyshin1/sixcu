@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190">
+<defs><linearGradient id="g0" x2=".45" y2="1"><stop stop-color="#fff5a4"/><stop offset=".55" stop-color="#ffcc41"/><stop offset="1" stop-color="#ed8518"/></linearGradient><linearGradient id="g1" x2=".45" y2="1"><stop stop-color="#c4b5ff"/><stop offset=".55" stop-color="#9471ff"/><stop offset="1" stop-color="#5932dc"/></linearGradient><linearGradient id="g2" x2=".45" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f9faff"/><stop offset="1" stop-color="#cdd6ff"/></linearGradient>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="spark" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12"/></defs>
+<ellipse cx="112" cy="167" rx="63" ry="8" fill="#ed8518" opacity=".22" filter="url(#shadow)"/>
+<use href="#spark" x="28" y="68" fill="#ffcc41"/><use href="#spark" transform="translate(186 116) scale(.8)" fill="#ffcc41"/>
+<circle cx="174" cy="39" r="4" fill="#ffcc41"/>
+<path d="M25 113l9-6m127-82 4-10M42 35l-5-8m152 43 9-4M51 142l-6 5" stroke="#986bfa" stroke-width="6" stroke-linecap="round"/>
+<use href="#spark" x="75" y="14" fill="#ffd355"/>
+<rect x="51" y="147" width="120" height="26" rx="10" fill="url(#g1)"/><ellipse cx="111" cy="148" rx="60" ry="12" fill="#c4afff"/>
+<path fill="url(#g0)" d="M103 102h16l4 25 16 6v8H83v-8l16-6Z"/>
+<rect x="75" y="132" width="72" height="17" rx="6" fill="#6440cf"/><rect x="81" y="131" width="60" height="12" rx="5" fill="url(#g1)"/><rect x="99" y="133" width="24" height="8" rx="2" fill="url(#g0)"/>
+<g transform="rotate(-8 111 104)"><path d="M76 48Q37 33 50 66Q57 84 92 89M145 48Q184 33 171 66Q164 84 129 89" stroke="url(#g0)" fill="none" stroke-width="9"/>
+<path d="M65 35H157Q156 110 111 117Q66 110 65 35" fill="url(#g0)"/>
+<path d="M75 43Q76 84 96 99" stroke="#fff8bb" opacity=".6" stroke-width="6" stroke-linecap="round" fill="none"/>
+<rect x="60" y="29" width="102" height="13" rx="6" fill="url(#g0)"/>
+<path d="m111 51 7 13 15 2-11 11 3 15-14-7-14 7 3-15-11-11 15-2Z" fill="#fff5bb" stroke="#f8aa21" stroke-width="2"/></g></svg>
